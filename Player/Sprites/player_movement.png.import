@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4mgesc8q72uo"
-path="res://.godot/imported/ExamplePlayerSprite.png-1a0713d9e212d397b05cebe8c8b9b26c.ctex"
+uid="uid://ddq3l06b8ux2d"
+path="res://.godot/imported/player_movement.png-74b84e8e4af7b333183a1a8eef6bfdb3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Player/Sprites/ExamplePlayerSprite.png"
-dest_files=["res://.godot/imported/ExamplePlayerSprite.png-1a0713d9e212d397b05cebe8c8b9b26c.ctex"]
+source_file="res://Player/Sprites/player_movement.png"
+dest_files=["res://.godot/imported/player_movement.png-74b84e8e4af7b333183a1a8eef6bfdb3.ctex"]
 
 [params]
 
