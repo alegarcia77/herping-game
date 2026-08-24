@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dactgq2a7nqcj"]
 
 [ext_resource type="Script" uid="uid://xr7u23fv5ii1" path="res://Player/Scripts/player.gd" id="1_4ntmi"]
-[ext_resource type="Texture2D" uid="uid://d2sduu3jcd3aw" path="res://Player/Sprites/player_movement.png" id="2_k53q1"]
+[ext_resource type="Texture2D" uid="uid://bwnu4lt2fnauw" path="res://Player/Sprites/player_movement.png" id="2_k53q1"]
 [ext_resource type="Script" uid="uid://dhy08p827tt55" path="res://Player/Scripts/player_state_machine.gd" id="3_btcbx"]
 [ext_resource type="Script" uid="uid://5ad4bscpuixk" path="res://Player/Scripts/state_idle.gd" id="4_gwnis"]
 [ext_resource type="Script" uid="uid://csa41u6q0b283" path="res://Player/Scripts/state_walk.gd" id="5_k53q1"]
@@ -137,13 +137,16 @@ _data = {
 }
 
 [node name="Player" type="CharacterBody2D" unique_id=839480999]
+collision_mask = 16
+motion_mode = 1
+wall_min_slide_angle = 0.17453292
 script = ExtResource("1_4ntmi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1384878243]
 shape = SubResource("CircleShape2D_edjgo")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=64910565]
-position = Vector2(0, -20)
+position = Vector2(0, -25)
 texture = ExtResource("2_k53q1")
 hframes = 21
 
@@ -158,3 +161,5 @@ script = ExtResource("4_gwnis")
 
 [node name="Walk" type="Node" parent="StateMachine" unique_id=730420285]
 script = ExtResource("5_k53q1")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1819687946]
